@@ -1,0 +1,15 @@
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/bin/Debug/net7.0/datastructures,array
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/bin/Debug/net7.0/datastructures,array.deps.json
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/bin/Debug/net7.0/datastructures,array.runtimeconfig.json
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/bin/Debug/net7.0/datastructures,array.dll
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/bin/Debug/net7.0/datastructures,array.pdb
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.csproj.AssemblyReference.cache
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.AssemblyInfoInputs.cache
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.AssemblyInfo.cs
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.csproj.CoreCompileInputs.cache
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.dll
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/refint/datastructures,array.dll
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.pdb
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/datastructures,array.genruntimeconfig.cache
+/Users/jalyahesenli/Projects/datastructures,array/datastructures,array/obj/Debug/net7.0/ref/datastructures,array.dll
